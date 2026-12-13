@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coco Catering | Katering Buffet Jakarta, Balikpapan, IKN &amp; Samarinda</title>
+<meta name="description" content="Coco Catering: paket buffet lengkap dengan perlengkapan acara mulai Rp499.000 per pax. Melayani Jakarta, Balikpapan, IKN dan Samarinda.">
+<link rel="icon" type="image/svg+xml" href="img/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1d3b;--navy2:#102a52;--gold:#c9a24b;--gold2:#e6c97a;--cream:#faf6ec;--ink:#17233a;--mut:#5d6a80}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Jost,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-size:16px}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.15;color:var(--navy)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;background:rgba(10,29,59,.97);border-bottom:1px solid rgba(201,162,75,.45)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:"Cormorant Garamond",serif;font-size:25px;font-weight:700;letter-spacing:.5px}
+.brand img{width:38px;height:38px}
+.brand b{color:var(--gold2)}
+nav{display:flex;align-items:center;gap:22px}
+nav a{color:#e8eaf0;text-decoration:none;font-size:14px;letter-spacing:.6px;text-transform:uppercase}
+nav a:hover{color:var(--gold2)}
+.lang{background:none;border:1px solid var(--gold);color:var(--gold2);padding:5px 12px;border-radius:20px;cursor:pointer;font:inherit;font-size:13px}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);text-decoration:none;border:0;padding:13px 28px;border-radius:30px;font:600 15px Jost,sans-serif;letter-spacing:.5px;cursor:pointer}
+.btn:hover{filter:brightness(1.07)}
+.btn.o{background:none;border:1px solid var(--gold);color:var(--gold2)}
+.hero{background:radial-gradient(circle at 80% 20%,var(--navy2),var(--navy) 65%);color:#fff;padding:70px 0 80px;position:relative;overflow:hidden}
+.hero .g{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.eyebrow{color:var(--gold2);letter-spacing:3px;font-size:13px;text-transform:uppercase;margin-bottom:16px;display:flex;align-items:center;gap:12px}
+.eyebrow:before{content:"";width:38px;height:1px;background:var(--gold)}
+.hero h1{color:#fff;font-size:clamp(38px,5.4vw,64px)}
+.hero h1 em{color:var(--gold2);font-style:italic}
+.hero p{color:#d3d9e6;margin:20px 0 28px;max-width:520px;font-size:17px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.arch{border-radius:260px 260px 14px 14px;overflow:hidden;border:2px solid var(--gold);padding:8px;background:var(--navy)}
+.arch img{border-radius:250px 250px 8px 8px;width:100%;aspect-ratio:4/5;object-fit:cover}
+.pricebadge{position:absolute;right:calc(50% - 560px + 20px);bottom:34px}
+.stats{background:var(--navy);border-top:1px solid rgba(201,162,75,.4);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding-top:26px;padding-bottom:26px;text-align:center}
+.stats b{display:block;font:600 30px "Cormorant Garamond",serif;color:var(--gold2)}
+.stats span{font-size:13px;letter-spacing:.8px;color:#c4cbdb;text-transform:uppercase}
+section{padding:78px 0}
+.sh{text-align:center;max-width:640px;margin:0 auto 42px}
+.sh .eyebrow{justify-content:center;color:var(--gold)}
+.sh .eyebrow:before,.sh .eyebrow:after{content:"";width:38px;height:1px;background:var(--gold)}
+.sh h2{font-size:clamp(30px,4vw,44px)}
+.sh p{color:var(--mut);margin-top:12px}
+.pkg{max-width:860px;margin:0 auto;background:#fff;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:6px;border-radius:6px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;box-shadow:0 18px 50px rgba(10,29,59,.12)}
+.pkg .l{background:var(--navy);color:#fff;padding:40px 34px;display:flex;flex-direction:column;justify-content:center}
+.pkg .l small{color:var(--gold2);letter-spacing:2px;text-transform:uppercase;font-size:12px}
+.pkg .l h3{color:#fff;font-size:34px;margin:8px 0 14px}
+.pkg .price{font:700 46px "Cormorant Garamond",serif;color:var(--gold2);line-height:1}
+.pkg .price span{font:400 14px Jost;color:#c4cbdb;display:block;margin-top:6px}
+.pkg .r{padding:36px 34px}
+.pkg ul{list-style:none}
+.pkg li{padding:7px 0 7px 28px;position:relative;border-bottom:1px dashed #e6dfc9}
+.pkg li:before{content:"";position:absolute;left:2px;top:15px;width:10px;height:10px;background:var(--gold);transform:rotate(45deg)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:28px}
+.tab{border:1px solid var(--gold);background:#fff;color:var(--navy);padding:8px 18px;border-radius:24px;cursor:pointer;font:500 14px Jost}
+.tab.on{background:var(--navy);color:var(--gold2);border-color:var(--navy)}
+.panel{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:start;background:#fff;border-radius:8px;padding:26px;box-shadow:0 10px 36px rgba(10,29,59,.08)}
+.panel img{border-radius:6px;width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--gold)}
+.panel h3{font-size:30px;margin-bottom:14px}
+.sets{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.sets h4{font:600 12px Jost;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.sets ul{list-style:none;font-size:14.5px}
+.sets li{padding:6px 0;border-bottom:1px solid #eee6d2}
+.note{font-size:13px;color:var(--mut);margin-top:12px}
+.event{background:var(--navy);color:#fff}
+.event .g{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+.event h2{color:#fff;font-size:clamp(30px,4vw,44px);margin-bottom:14px}
+.event p{color:#c9d1e2}
+.event ul{list-style:none;margin-top:18px}
+.event li{padding:6px 0 6px 26px;position:relative}
+.event li:before{content:"";position:absolute;left:0;top:14px;width:9px;height:9px;border:1px solid var(--gold);transform:rotate(45deg)}
+.event img{border-radius:6px;border:1px solid var(--gold);width:100%;aspect-ratio:3/2;object-fit:cover}
+.cities{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.city{background:#fff;border:1px solid #e6dfc9;border-top:3px solid var(--gold);padding:24px 18px;text-align:center;border-radius:4px}
+.city h3{font-size:26px}
+.city p{font-size:14px;color:var(--mut);margin-top:4px}
+.uses{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:0}
+.use{text-align:center;padding:22px 14px;border:1px solid #e6dfc9;border-radius:4px;background:#fff;font-weight:500;color:var(--navy)}
+.contact{background:linear-gradient(180deg,#fff,var(--cream))}
+.cg{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:start}
+.cg h2{font-size:clamp(30px,4vw,42px);margin-bottom:12px}
+.cg p{color:var(--mut)}
+form{background:#fff;border:1px solid var(--gold);padding:28px;border-radius:6px;display:grid;grid-template-columns:1fr 1fr;gap:14px;box-shadow:0 12px 40px rgba(10,29,59,.1)}
+form .f{grid-column:1/-1}
+label{font-size:13px;font-weight:500;color:var(--navy);display:block;margin-bottom:4px}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid #d9d2bd;border-radius:4px;font:inherit;background:#fffdf8}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+textarea{min-height:110px;resize:vertical}
+.hp{position:absolute;left:-9999px}
+#msg{font-size:14px;margin-top:4px;min-height:20px}
+footer{background:var(--navy);color:#b5bed2;text-align:center;padding:34px 0;font-size:14px;border-top:1px solid var(--gold)}
+footer b{color:var(--gold2);font-family:"Cormorant Garamond",serif;font-size:22px;display:block;margin-bottom:6px}
+@media(max-width:860px){
+nav a.h{display:none}
+.hero .g,.pkg,.panel,.event .g,.cg{grid-template-columns:1fr}
+.cities,.uses,.stats .wrap{grid-template-columns:1fr 1fr}
+.sets{grid-template-columns:1fr}
+form{grid-template-columns:1fr}
+.arch{max-width:380px;margin:0 auto}
+section{padding:56px 0}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top"><img src="img/logo.svg" alt="Coco Catering logo" width="38" height="38"><span>Coco <b>Catering</b></span></a>
+<nav>
+<a class="h" href="#paket" data-t="n1">Paket</a>
+<a class="h" href="#menu" data-t="n2">Menu</a>
+<a class="h" href="#lokasi" data-t="n3">Lokasi</a>
+<a class="h" href="#kontak" data-t="n4">Hubungi Kami</a>
+<button class="lang" id="lang" type="button">EN</button>
+</nav></div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap g">
+<div>
+<div class="eyebrow" data-t="h0">Katering Buffet Eksklusif</div>
+<h1 data-t="h1">Hidangan Prasmanan <em>Berkelas</em> untuk Setiap Momen Penting</h1>
+<p data-t="h2">Paket buffet lengkap dengan perlengkapan acara, dilayani profesional di Jakarta, Balikpapan, IKN dan Samarinda.</p>
+<div class="cta"><a class="btn" href="#kontak" data-t="h3">Minta Penawaran</a><a class="btn o" href="#menu" data-t="h4">Lihat Menu</a></div>
+</div>
+<div class="arch"><img src="img/hero.jpg" alt="Buffet Coco Catering" width="1200" height="675"></div>
+</div></div>
+<div class="stats"><div class="wrap">
+<div><b>499rb</b><span data-t="s1">Mulai / pax</span></div>
+<div><b>6</b><span data-t="s2">Kategori Menu</span></div>
+<div><b>4</b><span data-t="s3">Kota Layanan</span></div>
+<div><b>100%</b><span data-t="s4">Perlengkapan Acara</span></div>
+</div></div>
+
+<section id="paket"><div class="wrap">
+<div class="sh"><div class="eyebrow" data-t="p0">Paket Kami</div><h2 data-t="p1">Satu Paket, Semua Siap</h2><p data-t="p2">Kami urus hidangan dan perlengkapan acaranya, Anda fokus pada tamu.</p></div>
+<div class="pkg">
+<div class="l"><small data-t="p3">Paket Buffet Lengkap</small><h3>Buffet Prasmanan</h3><div class="price">Rp499.000<span data-t="p4">mulai dari, per pax</span></div></div>
+<div class="r"><ul>
+<li data-t="pl1">Enam kategori menu: sayur/soup, tiga hidangan utama, pendamping dan pelengkap</li>
+<li data-t="pl2">Perlengkapan acara lengkap untuk event Anda</li>
+<li data-t="pl3">Penataan counter buffet dan tim penyaji</li>
+<li data-t="pl4">Pilihan menu bisa disesuaikan dengan selera dan acara</li>
+<li data-t="pl5">Tersedia di Jakarta, Balikpapan, IKN dan Samarinda</li>
+</ul><div style="margin-top:22px"><a class="btn" href="#kontak" data-t="h3">Minta Penawaran</a></div></div>
+</div></div></section>
+
+<section id="menu" style="background:#fff"><div class="wrap">
+<div class="sh"><div class="eyebrow" data-t="m0">Menu Buffet</div><h2 data-t="m1">Pilihan Hidangan</h2><p data-t="m2">Dua set pilihan di setiap kategori. Susunan akhir kita sesuaikan bersama.</p></div>
+<div class="tabs" id="tabs"></div>
+<div class="panel" id="panel"></div>
+</div></section>
+
+<section class="event"><div class="wrap g">
+<div><div class="eyebrow" data-t="e0">Perlengkapan Acara</div><h2 data-t="e1">Lengkap dengan Perlengkapan Event Anda</h2>
+<p data-t="e2">Harga paket sudah termasuk perlengkapan acara, jadi tidak perlu menyewa vendor terpisah.</p>
+<ul><li data-t="el1">Counter buffet dan chafing dish</li><li data-t="el2">Peralatan makan dan penyajian</li><li data-t="el3">Tim penyaji yang rapi dan ramah</li></ul></div>
+<img src="img/event.jpg" alt="Penataan acara Coco Catering" loading="lazy" width="1200" height="675">
+</div></section>
+
+<section id="lokasi"><div class="wrap">
+<div class="sh"><div class="eyebrow" data-t="l0">Area Layanan</div><h2 data-t="l1">Hadir di Empat Kota</h2></div>
+<div class="cities">
+<div class="city"><h3>Jakarta</h3><p data-t="lc1">Acara kantor, hotel dan gedung</p></div>
+<div class="city"><h3>Balikpapan</h3><p data-t="lc2">Korporasi, industri dan keluarga</p></div>
+<div class="city"><h3>IKN</h3><p data-t="lc3">Acara instansi dan proyek</p></div>
+<div class="city"><h3>Samarinda</h3><p data-t="lc4">Gathering dan pernikahan</p></div>
+</div>
+<div class="sh" style="margin-top:56px;margin-bottom:24px"><h2 style="font-size:32px" data-t="u0">Cocok untuk</h2></div>
+<div class="uses">
+<div class="use" data-t="u1">Rapat &amp; seminar</div><div class="use" data-t="u2">Acara instansi</div><div class="use" data-t="u3">Pernikahan</div><div class="use" data-t="u4">Gathering &amp; ulang tahun</div>
+</div></div></section>
+
+<section class="contact" id="kontak"><div class="wrap cg">
+<div><div class="eyebrow" style="color:var(--gold)" data-t="c0">Hubungi Kami</div><h2 data-t="c1">Rencanakan Acara Anda</h2><p data-t="c2">Isi formulir, tim kami akan membalas ke kontak yang Anda berikan dengan penawaran sesuai kebutuhan acara.</p></div>
+<form id="f" novalidate>
+<div><label for="nama" data-t="f1">Nama</label><input id="nama" required maxlength="120"></div>
+<div><label for="email" data-t="f2">Email atau WhatsApp</label><input id="email" required maxlength="160"></div>
+<div><label for="kota" data-t="f3">Kota acara</label><select id="kota"><option>Jakarta</option><option>Balikpapan</option><option>IKN</option><option>Samarinda</option></select></div>
+<div><label for="pax" data-t="f4">Perkiraan jumlah tamu</label><input id="pax" type="number" min="1" max="100000"></div>
+<div class="f"><label for="tgl" data-t="f5">Tanggal acara (perkiraan)</label><input id="tgl" maxlength="60"></div>
+<div class="f"><label for="pesan" data-t="f6">Pesan</label><textarea id="pesan" required maxlength="3000"></textarea></div>
+<input class="hp" id="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="f"><button class="btn" id="sb" type="submit" data-t="f7">Kirim</button><div id="msg" role="status"></div></div>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap"><b>Coco Catering</b><span data-t="ft">Katering buffet Jakarta, Balikpapan, IKN dan Samarinda.</span><br>&copy; <span id="yr"></span> Coco Catering</div></footer>
+
+<script>
+var ENDPOINT="REPLACE_ME";
+var T={id:{n1:"Paket",n2:"Menu",n3:"Lokasi",n4:"Hubungi Kami",h0:"Katering Buffet Eksklusif",h1:"Hidangan Prasmanan <em>Berkelas</em> untuk Setiap Momen Penting",h2:"Paket buffet lengkap dengan perlengkapan acara, dilayani profesional di Jakarta, Balikpapan, IKN dan Samarinda.",h3:"Minta Penawaran",h4:"Lihat Menu",s1:"Mulai / pax",s2:"Kategori Menu",s3:"Kota Layanan",s4:"Perlengkapan Acara",p0:"Paket Kami",p1:"Satu Paket, Semua Siap",p2:"Kami urus hidangan dan perlengkapan acaranya, Anda fokus pada tamu.",p3:"Paket Buffet Lengkap",p4:"mulai dari, per pax",pl1:"Enam kategori menu: sayur/soup, tiga hidangan utama, pendamping dan pelengkap",pl2:"Perlengkapan acara lengkap untuk event Anda",pl3:"Penataan counter buffet dan tim penyaji",pl4:"Pilihan menu bisa disesuaikan dengan selera dan acara",pl5:"Tersedia di Jakarta, Balikpapan, IKN dan Samarinda",m0:"Menu Buffet",m1:"Pilihan Hidangan",m2:"Dua set pilihan di setiap kategori. Susunan akhir kita sesuaikan bersama.",e0:"Perlengkapan Acara",e1:"Lengkap dengan Perlengkapan Event Anda",e2:"Harga paket sudah termasuk perlengkapan acara, jadi tidak perlu menyewa vendor terpisah.",el1:"Counter buffet dan chafing dish",el2:"Peralatan makan dan penyajian",el3:"Tim penyaji yang rapi dan ramah",l0:"Area Layanan",l1:"Hadir di Empat Kota",lc1:"Acara kantor, hotel dan gedung",lc2:"Korporasi, industri dan keluarga",lc3:"Acara instansi dan proyek",lc4:"Gathering dan pernikahan",u0:"Cocok untuk",u1:"Rapat & seminar",u2:"Acara instansi",u3:"Pernikahan",u4:"Gathering & ulang tahun",c0:"Hubungi Kami",c1:"Rencanakan Acara Anda",c2:"Isi formulir, tim kami akan membalas ke kontak yang Anda berikan dengan penawaran sesuai kebutuhan acara.",f1:"Nama",f2:"Email atau WhatsApp",f3:"Kota acara",f4:"Perkiraan jumlah tamu",f5:"Tanggal acara (perkiraan)",f6:"Pesan",f7:"Kirim",ft:"Katering buffet Jakarta, Balikpapan, IKN dan Samarinda.",ok:"Terima kasih, pesan Anda sudah terkirim. Kami segera menghubungi Anda.",bad:"Mohon isi nama, kontak dan pesan.",err:"Maaf, gagal mengirim. Silakan coba lagi.",setA:"Set A",setB:"Set B",stok:"* Tergantung stok pasar"},
+en:{n1:"Package",n2:"Menu",n3:"Locations",n4:"Contact",h0:"Exclusive Buffet Catering",h1:"Refined Buffet Dining for Every <em>Important</em> Occasion",h2:"A complete buffet package with event equipment, professionally served in Jakarta, Balikpapan, IKN and Samarinda.",h3:"Request a Quote",h4:"View Menu",s1:"From / pax",s2:"Menu Categories",s3:"Cities Served",s4:"Event Equipment",p0:"Our Package",p1:"One Package, Fully Ready",p2:"We handle the food and the event equipment, you focus on your guests.",p3:"Complete Buffet Package",p4:"starting from, per pax",pl1:"Six menu categories: soup and vegetables, three main courses, side dishes and accompaniments",pl2:"Complete event equipment included",pl3:"Buffet counter setup and serving team",pl4:"Menu can be tailored to your taste and occasion",pl5:"Available in Jakarta, Balikpapan, IKN and Samarinda",m0:"Buffet Menu",m1:"Our Dishes",m2:"Two sets of options in every category. We tailor the final selection together.",e0:"Event Equipment",e1:"Complete with Your Event Equipment",e2:"The package price already includes event equipment, so there is no need for a separate vendor.",el1:"Buffet counters and chafing dishes",el2:"Tableware and serving ware",el3:"A tidy, friendly serving team",l0:"Service Areas",l1:"Present in Four Cities",lc1:"Office, hotel and venue events",lc2:"Corporate, industry and family events",lc3:"Institutional and project events",lc4:"Gatherings and weddings",u0:"Perfect for",u1:"Meetings & seminars",u2:"Institutional events",u3:"Weddings",u4:"Gatherings & birthdays",c0:"Contact Us",c1:"Plan Your Event",c2:"Fill in the form and our team will reply to the contact you give with a quote tailored to your event.",f1:"Name",f2:"Email or WhatsApp",f3:"Event city",f4:"Estimated number of guests",f5:"Event date (approximate)",f6:"Message",f7:"Send",ft:"Buffet catering in Jakarta, Balikpapan, IKN and Samarinda.",ok:"Thank you, your message has been sent. We will contact you shortly.",bad:"Please fill in your name, contact and message.",err:"Sorry, sending failed. Please try again.",setA:"Set A",setB:"Set B",stok:"* Subject to market stock"}};
+/* menu: [titleID,titleEN,img,A_id[],A_en[],B_id[],B_en[]] */
+var M=[
+["Sayur / Soup","Soup & Vegetables","sayur.jpg",
+["Soup Jagung Sosis","Soup Kimlo","Soup Ayam Kampung","Soup Cream Sayuran","Cap Cay Goreng Special / Sapo Tahu Cap Cay"],
+["Corn & Sausage Soup","Kimlo Soup","Free-range Chicken Soup","Creamy Vegetable Soup","Special Stir-fried Cap Cay / Tofu Cap Cay Hotpot"],
+["Sayur Asam Jakarta / Kutai / Keladi","Sayur Lodeh / Sayur Santan Labu Kuning","Soup Ayam Kampung / Soup Sayuran Segar","Oseng Buncis Udang / Oseng Pakis Daun Singkong","Cah Kangkung Bawang Putih / Ayam / Udang"],
+["Sayur Asam Jakarta / Kutai / Taro","Vegetable Lodeh / Pumpkin in Coconut Milk","Free-range Chicken Soup / Fresh Vegetable Soup","Stir-fried Green Beans with Prawn / Cassava Leaf Pakis","Garlic Water Spinach, with Chicken or Prawn"]],
+["Hidangan Utama 1","Main Course 1 (Beef & Prawn)","utama1.jpg",
+["Daging Masak Lada Hitam / Lombok Ijo","Daging Masak Rendang / Merah / Gulai / Kari","Udang Goreng Tepung / Balut Panir / Mayonaise","Udang Saos Tiram / Mentega / Asam Manis"],
+["Beef in Black Pepper / Green Chili","Beef Rendang / Red Sauce / Gulai / Curry","Battered / Breaded / Mayonnaise Prawn","Prawn in Oyster / Butter / Sweet & Sour Sauce"],
+["Daging Masak Rendang / Tongseng / Merah / Gulai / Kari","Daging Masak Bumbu Sate / Rujak / Bistik / Semur","Empal Daging Gepuk / Serundeng / Balado","Udang Masak Sambal Goreng / Balado Kentang / Lombok Ijo","Udang Saos Padang / Woku / Goreng Tepung Bumbu Peyek"],
+["Beef Rendang / Tongseng / Red Sauce / Gulai / Curry","Beef in Satay / Rujak Spice / Steak / Semur","Empal Beef Gepuk / Serundeng / Balado","Prawn Sambal Goreng / Potato Balado / Green Chili","Padang Sauce / Woku / Crispy Peyek-spiced Prawn"]],
+["Hidangan Utama 2","Main Course 2 (Chicken)","ayam.jpg",
+["Ayam Masak Lada Hitam / Asam Manis / Mentega","Ayam Masak Kecap / Rendang / Rica Kemangi","Ayam Goreng Wangi / Laos / Tepung","Ayam Panggang Madu Wijen","Ayam Panggang Rica Kemangi / Bumbu Rujak"],
+["Chicken in Black Pepper / Sweet & Sour / Butter","Chicken in Soy / Rendang / Basil Rica","Fragrant / Galangal / Crispy Fried Chicken","Honey Sesame Grilled Chicken","Basil Rica / Rujak Spice Grilled Chicken"],
+["Ayam Panggang Madu Wijen","Ayam Panggang Rica Kemangi","Ayam Masak Merah / Gulai / Kari / Kecap","Ayam Masak Rendang / Lombok Ijo","Ayam Masak Rica Kemangi / Woku"],
+["Honey Sesame Grilled Chicken","Basil Rica Grilled Chicken","Chicken in Red Sauce / Gulai / Curry / Soy","Chicken Rendang / Green Chili","Basil Rica / Woku Chicken"]],
+["Hidangan Utama 3","Main Course 3 (Fish)","ikan.jpg",
+["Ikan Fillet Saos Asam Manis / Saos Lemon / Goreng Krispi","Ikan Fillet Masak Woku Belanga / Dabu Dabu"],
+["Fish Fillet in Sweet & Sour / Lemon Sauce / Crispy Fried","Fish Fillet Woku Belanga / Dabu Dabu"],
+["Ikan Fillet Goreng Crispy / Dabu","Ikan Panggang Bumbu Rujak / Rica Kemangi *","Ikan Masak Balado / Bumbu Rujak / Rica Kemangi *"],
+["Crispy Fried Fish Fillet / Dabu","Grilled Fish Rujak Spice / Basil Rica *","Fish Balado / Rujak Spice / Basil Rica *"],true],
+["Hidangan Pendamping","Side Dishes","pendamping.jpg",
+["Sapo Tahu Cap Cay / Ifu Mie Cap Cay","Mie Goreng Special / Soun Cah Kombinasi","Sambal Goreng Hati Kentang Basah / Kering","Cap Cay Goreng Special"],
+["Tofu Cap Cay Hotpot / Ifu Noodle Cap Cay","Special Fried Noodles / Mixed Stir-fried Glass Noodles","Liver & Potato Sambal Goreng, wet / dry","Special Stir-fried Cap Cay"],
+["Empal Jagung Udang / Tahu Tempe Goreng / Tempe Tahu Bacem","Perkedel Kentang / Tahu","Urapan / Karedok / Oseng Kangkung"],
+["Corn & Prawn Fritters / Fried Tofu & Tempeh / Sweet-braised Tempeh & Tofu","Potato / Tofu Perkedel","Urap / Karedok / Stir-fried Water Spinach"]],
+["Hidangan Pelengkap","Accompaniments","pelengkap.jpg",
+["Nasi Putih","Acar","Sambal Terasi / Dabu Dabu","Kerupuk Udang","Air Mineral Gelas","Buah Iris 3 macam (Semangka, Nenas, Melon / Pepaya)","Sirup"],
+["Steamed Rice","Acar Pickles","Terasi Sambal / Dabu Dabu","Prawn Crackers","Mineral Water Cups","Sliced Fruit, 3 kinds (Watermelon, Pineapple, Melon / Papaya)","Syrup"],
+["Nasi Putih","Lalapan","Sambal Terasi / Jeruk / Mangga / Dabu Dabu","Kerupuk Udang","Air Mineral Gelas","Buah Iris 3 macam (Semangka, Nenas, Melon / Pepaya)","Sirup"],
+["Steamed Rice","Fresh Vegetables (Lalapan)","Terasi / Citrus / Mango Sambal / Dabu Dabu","Prawn Crackers","Mineral Water Cups","Sliced Fruit, 3 kinds (Watermelon, Pineapple, Melon / Papaya)","Syrup"]]
+];
+var lang="id",cur=0;
+try{var s=localStorage.getItem("lang");if(s==="en"||s==="id")lang=s;else if((navigator.language||"").toLowerCase().indexOf("id")!==0)lang="en"}catch(e){if((navigator.language||"").toLowerCase().indexOf("id")!==0)lang="en"}
+function li(a){return a.map(function(x){return "<li>"+x.replace(/&/g,"&amp;")+"</li>"}).join("")}
+function render(){
+ var d=T[lang],i=lang==="id"?0:1;
+ document.documentElement.lang=lang;
+ document.querySelectorAll("[data-t]").forEach(function(e){var k=e.getAttribute("data-t");if(d[k]!==undefined)e.innerHTML=d[k]});
+ document.getElementById("lang").textContent=lang==="id"?"EN":"ID";
+ document.getElementById("tabs").innerHTML=M.map(function(m,k){return '<button type="button" class="tab'+(k===cur?" on":"")+'" data-k="'+k+'">'+m[i]+"</button>"}).join("");
+ var m=M[cur],o=lang==="id"?0:1;
+ document.getElementById("panel").innerHTML='<img src="img/'+m[2]+'" alt="'+m[i]+'" loading="lazy" width="1200" height="675"><div><h3>'+m[i]+'</h3><div class="sets"><div><h4>'+d.setA+"</h4><ul>"+li(m[3+o])+'</ul></div><div><h4>'+d.setB+"</h4><ul>"+li(m[5+o])+"</ul></div></div>"+(m[7]?'<p class="note">'+d.stok+"</p>":"")+"</div>";
+ document.querySelectorAll(".tab").forEach(function(b){b.onclick=function(){cur=+b.getAttribute("data-k");render()}});
+}
+document.getElementById("lang").onclick=function(){lang=lang==="id"?"en":"id";try{localStorage.setItem("lang",lang)}catch(e){}render()};
+document.getElementById("yr").textContent=new Date().getFullYear();
+render();
+document.getElementById("f").addEventListener("submit",function(ev){
+ ev.preventDefault();
+ var d=T[lang],g=function(x){return document.getElementById(x).value.trim()},msg=document.getElementById("msg"),sb=document.getElementById("sb");
+ if(g("website"))return;
+ if(!g("nama")||!g("email")||!g("pesan")){msg.style.color="#a33";msg.textContent=d.bad;return}
+ sb.disabled=true;msg.style.color="#555";msg.textContent="...";
+ var body=JSON.stringify({nama:g("nama"),kontak:g("email"),kota:g("kota"),pax:g("pax"),tanggal:g("tgl"),pesan:g("pesan"),lang:lang});
+ fetch(ENDPOINT,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:body}).then(function(){
+  msg.style.color="#1b6b3a";msg.textContent=d.ok;document.getElementById("f").reset();sb.disabled=false
+ }).catch(function(){msg.style.color="#a33";msg.textContent=d.err;sb.disabled=false});
+});
+</script>
+</body>
+</html>
