@@ -101,7 +101,6 @@ footer{background:var(--navy);color:#b5bed2;text-align:center;padding:34px 0;fon
 footer b{color:var(--gold2);font-family:"Cormorant Garamond",serif;font-size:22px;display:block;margin-bottom:6px}
 @media(max-width:860px){
 .pk2,.addon{grid-template-columns:1fr}.addon .ai{min-height:260px}
-.clients .box{grid-template-columns:1fr}
 nav a.h{display:none}
 .hero .g,.pkg,.panel,.event .g,.cg{grid-template-columns:1fr}
 .cities,.uses,.stats .wrap{grid-template-columns:1fr 1fr}
@@ -110,12 +109,6 @@ form{grid-template-columns:1fr}
 .arch{max-width:380px;margin:0 auto}
 section{padding:56px 0}
 }
-.clients{background:#fff;padding:54px 0}
-.clients .box{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;border:1px solid #e6dfc9;border-radius:8px;padding:28px 30px}
-.clients .box img{width:100%;height:auto;margin:0 auto}
-.clients .col{display:flex;flex-direction:column;gap:26px;align-items:center}
-.clients .pair img{width:auto;max-width:100%;max-height:96px;object-fit:contain}
-.clients .pair{display:grid;grid-template-columns:auto 1fr;justify-items:center;gap:20px;align-items:center;width:100%}
 .pk2{display:grid;grid-template-columns:1fr 1fr;gap:26px;max-width:900px;margin:0 auto}
 .pc{background:#fff;border:1px solid var(--gold);border-radius:6px;padding:34px 30px;position:relative;box-shadow:0 14px 40px rgba(10,29,59,.1);display:flex;flex-direction:column}
 .pc small,.at small{color:var(--gold);letter-spacing:2px;text-transform:uppercase;font-size:12px}
@@ -136,6 +129,11 @@ section{padding:56px 0}
 .at{padding:30px 28px;display:flex;flex-direction:column}
 .at h3{font-size:32px;margin:6px 0 10px}
 .at p{color:var(--mut);margin-bottom:12px}
+
+.clients{background:#fff;padding:54px 0}
+.logos{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;border:1px solid #e6dfc9;border-radius:8px;padding:20px;background:#fff}
+.logos img{width:100%;height:auto;aspect-ratio:16/7;object-fit:contain}
+@media(max-width:860px){.pk2,.addon{grid-template-columns:1fr}.addon .ai{min-height:260px}.logos{grid-template-columns:repeat(3,1fr);gap:6px;padding:12px}}
 </style>
 </head>
 <body>
@@ -168,7 +166,7 @@ section{padding:56px 0}
 
 <section class="clients"><div class="wrap">
 <div class="sh" style="margin-bottom:28px"><div class="eyebrow" data-t="cl0">Kepercayaan</div><h2 data-t="cl1">Dipercaya oleh Instansi &amp; Korporasi</h2></div>
-<div class="box"><img src="img/klien1.png" alt="Logo klien BUMN dan korporasi" loading="lazy"><div class="col"><img src="img/klien2.png" alt="Logo klien BUMN" loading="lazy"><div class="pair"><img src="img/klien3.png" alt="Pertamina Hulu Mahakam" loading="lazy"><img src="img/klien4.png" alt="Pertamina" loading="lazy"></div></div></div>
+<div class="logos"><img src="img/klien/01.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/02.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/03.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/04.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/05.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/06.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/07.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/08.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/09.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/10.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/11.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/12.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/13.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/14.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/15.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/16.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/17.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/18.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/19.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/20.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/21.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/22.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/23.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/24.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/25.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/26.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/27.png" alt="Logo klien" loading="lazy" width="320" height="140"><img src="img/klien/28.png" alt="Logo klien" loading="lazy" width="320" height="140"></div>
 </div></section>
 
 <section id="paket"><div class="wrap">
